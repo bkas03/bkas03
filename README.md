@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi, I'm Bikas Kotal 👋
 
-<!--
-**bkas03/bkas03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Science Student | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in Java, Backend Development, and Full-Stack Web Development. I enjoy solving problems, building practical applications, and learning how software systems work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tech Stack
+
+Languages: Java, JavaScript, SQL, HTML, CSS
+
+Backend: Spring Boot, REST APIs, Spring Security, JWT, Hibernate/JPA
+
+Database: MySQL
+
+Tools: Git, GitHub, IntelliJ IDEA, VS Code
+
+🚀 Featured Project
+
+TripNest — Travel Planning & Trip Management Platform
+
+A full-stack web application developed as part of the Infosys Springboard Virtual Internship 7.0.
+
+📚 Currently Learning
+Backend Development
+Spring Boot
+REST API Development
+Data Structures & Algorithms
+Database Management
+🔗 Connect
+LinkedIn: https://www.linkedin.com/in/bikaskotal
+GitHub: https://github.com/bkas03
